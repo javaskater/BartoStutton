@@ -30,6 +30,11 @@
     * but the max under $\pi\prime$ might be greater than the max under $\pi$ alone
 # 125 
 ## Off policies
+* b and $\pi$ are policies
+  * b is the behaviour or exploratory policy.
+  * $\pi$ is the target policy, the policy we want to reach.
+* remember $v^\pi$ and $q^\pi$ are well explained at [answers 68 and 58 of this StackExchange Post](https://datascience.stackexchange.com/questions/9832/what-is-the-q-function-and-what-is-the-v-function-in-reinforcement-learning) 
+* [deterministic-vs-stochastic-policies Baeldung blog](https://www.baeldung.com/cs/rl-deterministic-vs-stochastic-policies)
 # 126
 * the notation $A_{t:T-1} \sim \pi$ means that the choice of 
   * $A_t$ when coming from $S_t$ (which brings to $S_{t+1}$)
@@ -38,6 +43,8 @@
 * is all done using the politic $\Pi$
 * $Pr(A_t, S_{t+1}, A_{t+1}, S_{t+2}, ..., S_T | S_t) = \pi(A_t|S_t) \times p(S_{t+1}|A_t, S_t) \times Pr(A_{t+1}, S_{t+2}, ..., S_T | S_{t+1})$
   * $p(S_{t+1}|A_t, S_t)$ if the probaility we reach $S_{t+1}$ under the hypothese we come from $S_t$ through action $A_t$ which itself is only $\pi(A_t|S_t)$ probable ! 
+    * $\pi$ itself if the probability that the action $A_t$ will be executed between $S_{t+1}$ and $S_t$
+    * le MDP transition probailities are explained in 3.4 (page 71) 
 * [MDP](https://builtin.com/machine-learning/markov-decision-process) or _Markov Decision Process_
 * Equation 5_4 I intorduced the coefficient inside the Expectation 
   *  The value function is given in equation 3.12 page 80 [What $E_\pi$ means](https://stats.stackexchange.com/questions/373076/what-does-an-expectation-with-respect-to-a-policy-mean-in-the-reinforcement-lear) it is a mean on all the possible trajectoris from s ?
@@ -55,3 +62,7 @@
 ## Exercice 5.5:
 * there is an error in multiplying 0.9 and 0.1 by $\frac{1}{2}$ 
   * we don't find this $\frac{1}{2}$ in the las equality
+
+# p 131
+* Equation 5.8 is [incremental averaging](https://math.stackexchange.com/questions/106700/incremental-averaging)
+  * the term was first coined in [this demo om my equation 5.8](http://www.incompleteideas.net/book/first/5/node8.html) 

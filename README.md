@@ -104,3 +104,10 @@ Primary author of TeX: D.E. Knuth.
 * As I installed texlive-full the best thing to do is to use the command line to generate
   * either a pdf
   * or a hteml file !!!
+# Links
+* The [classical david Silver](https://www.davidsilver.uk/wp-content/uploads/2020/03/MDP.pdf) recommended in the [CNAM Course RCP211](https://cedric.cnam.fr/vertigo/cours/RCP211/)
+* a good [introduction to the Markov Decision Process](https://builtin.com/machine-learning/markov-decision-process)
+  * concept of [expected value in Markov Chain](https://fastercapital.com/content/Markov-chains--Predicting-the-Future--Expected-Value-in-Markov-Chains.html#Understanding-the-Concept-of-Expected-Value) 
+  * [difference between $q\pi$ and $v_\pi$](https://datascience.stackexchange.com/questions/9832/what-is-the-q-function-and-what-is-the-v-function-in-reinforcement-learning)
+* [The transition Matrix $P_{ss'}$](https://maelfabien.github.io/rl/RL_2/#markov-process-mp)  
+  * if there are ten states it is a $10 \times 10$ matrix
